@@ -516,7 +516,7 @@
 
 ## 组件 16 尾部作者签名区
 
-> 固定签名文案以正文段落形式呈现；有个人名片/引导图素材才放图，无素材整块删。
+> 固定签名文案以正文段落形式呈现；有个人名片/引导图素材才放图，无素材整块删。**互动三连段（第二个 `<p>`，"点赞·在看·转发"）默认删除，不写入产物**；仅当用户明确要求"保留互动三连 / 加上点赞在看引导"时才保留本段。
 
 ```html
 <section style="padding:0 10px;">
@@ -524,8 +524,9 @@
     <span leaf=""><img src="{{个人名片或引导图URL，无则删本 section}}" style="max-width:100%;height:auto;display:block;margin:0 auto;"></span>
   </section>
   <p style="margin-bottom:20px;font-size:15px;line-height:1.8;text-align:justify;">
-    <span leaf="">我是 {{作者名}}，{{一句话简介，如：热衷于分享 AI 观察与干货}}。</span>
+    <span leaf="">我是最懂你的AI情报局，专注做你的 AI 情报站。</span>
   </p>
+  <!-- 互动三连：默认删除本 <p>，仅用户明确要求保留时才输出 -->
   <p style="margin-bottom:20px;font-size:15px;line-height:1.8;text-align:justify;">
     <span leaf="">如果你觉得今天这篇有收获，欢迎</span>
     <strong style="color:#DC2626;"><span leaf="">点赞、在看、转发</span></strong>
@@ -556,7 +557,7 @@
 
   <!-- 7. END 分割线（组件15） -->
 
-  <!-- 8. 尾部签名（组件16） -->
+  <!-- 8. 尾部签名（组件16，默认仅作者介绍段；互动三连段默认删除，仅用户要求时保留） -->
 
 </section>
 ```
@@ -595,7 +596,7 @@
 | 生活/情感随笔 | 正文6 + 居中金句8d + 灰底旁注8c | 金句引用8a（少量） |
 | 案例实战 | case-label 10a / timeline 11c + step-label 10a | 浅红引用8b、踩坑提示9b |
 
-所有类型共用固定结构：引言卡 2 + 导读 3（3+ 章节）+ 编号章节 5 + END 15 + 签名 16。
+所有类型共用固定结构：引言卡 2 + 导读 3（3+ 章节）+ 编号章节 5 + END 15 + 签名 16（默认仅作者介绍段，互动三连段默认删除）。
 
 ---
 
